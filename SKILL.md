@@ -4,6 +4,12 @@
 
 Base pack: `~/workspace/toon-shorts-pack/` (Remotion + Three.js; 2D stick figures in a stylised 3D toon world, 9:16). Installed 27 Nov 2026 on lugas's order. VM-specific facts (port-probe patch, swangle GL, benchmarks) live in `~/workspace/toon-shorts-pack/VM-NOTES.md` — read it before any render. This file is the improvement layer lugas ordered on 30 Nov 2026 ("tambahin biar lebih baik dan sempurna, masukin ke skillnya"): everything below ADDS to the pack's own workflow and wins wherever the two disagree.
 
+## House adaptation — how lugas works
+
+- Execute first, report briefly in casual Indonesian; a video is done only after the final file itself passes the duration gate and the contact-sheet check in this skill — never on a render log.
+- Note the skills used in the video folder's notes / BUILD_NOTE. If any part of this pipeline conflicts with a current lugas order, the order wins and the conflict is flagged to him, not silently followed.
+- Content lugas ordered deleted or stopped is never revived as a test or a re-render.
+
 ## Process gate
 
 - The pack's files trip the platform security check (happened 27 Nov and again 30 Nov). Running its engine (setup, stills, renders) needs lugas's explicit go-ahead in the conversation where the flag fires; his 27 Nov override ("langsung install") covered that install, not future runs. Reading and planning need no gate.
